@@ -60,51 +60,6 @@ The research evaluates models using classification and statistical performance m
 - Statistical significance testing
 
 The reported results and visualisations are available in the `results` folder.
-
-## Repository Structure
-
-```text
-Diabetic-Retinopathy-Detection-Deep-Learning/
-│
-├── README.md
-├── requirements.txt
-├── notebooks/
-│   └── [Project notebooks]
-│
-└── results/
-    └── [Graphs, evaluation results and visualisations]
-```
-
-*Update the structure above to match the actual files in this repository.*
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/sidramasoodahmed-hub/Diabetic-Retinopathy-Detection-Deep-Learning.git
-```
-
-Move into the project directory:
-
-```bash
-cd Diabetic-Retinopathy-Detection-Deep-Learning
-```
-
-Install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
-## Running the Project
-
-1. Download the required datasets from their original sources.
-2. Configure the dataset paths in the relevant notebook or scripts.
-3. Install the dependencies.
-4. Open the project notebooks using Jupyter Notebook or JupyterLab.
-5. Run the notebook cells in the required order.
-
 ## Research Context
 
 This project was undertaken as part of an MS Data Science research thesis at FAST-NUCES (2025–2026).
