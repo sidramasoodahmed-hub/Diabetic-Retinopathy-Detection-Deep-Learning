@@ -1,0 +1,6 @@
+Method,AUC,Kappa,F1,Accuracy
+resnet50 + TTA,0.7734,0.4013,0.1774,12.31
+efficientnet_b3 + TTA,0.8045,0.4497,0.3025,19.87
+vit_small_patch16_224 + TTA,0.7639,0.457,0.2515,15.77
+Averaging Ensemble,0.8198,0.4742,0.2582,16.09
+Stacking Ensemble,0.8595,0.7007,0.5095,75.91

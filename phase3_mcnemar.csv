@@ -1,0 +1,7 @@
+Method 1,Method 2,Statistic,P-value,Significant
+ResNet50,EfficientNet-B3,369.7038,0.0,Yes
+ResNet50,ViT-Small,137.0434,0.0,Yes
+EfficientNet-B3,ViT-Small,130.2785,0.0,Yes
+EfficientNet-B3,Averaging,142.2257,0.0,Yes
+EfficientNet-B3,Stacking,3012.9206,0.0,Yes
+Averaging,Stacking,3270.1816,0.0,Yes

@@ -1,0 +1,6 @@
+Method,Brier Score
+ResNet50,0.2014
+EfficientNet-B3,0.1836
+ViT-Small,0.22
+Averaging,0.1964
+Stacking,0.0714
